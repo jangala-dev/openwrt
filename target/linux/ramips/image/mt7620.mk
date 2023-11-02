@@ -1425,6 +1425,18 @@ define Device/zbtlink_zbt-we826-32m
 endef
 TARGET_DEVICES += zbtlink_zbt-we826-32m
 
+define Device/jangala_getbox-v1-1
+  SOC := mt7620a
+  IMAGE_SIZE := 32448k
+  DEVICE_VENDOR := Jangala
+  DEVICE_MODEL := Get Box (Lamb)
+  DEVICE_VARIANT := 32M
+  DEVICE_PACKAGES := kmod-mt76x2 kmod-usb2 kmod-usb-ohci kmod-sdhci-mt7620
+  SUPPORTED_DEVICES += getbox-v1-1
+endef
+TARGET_DEVICES += jangala_getbox-v1-1
+
+
 define Device/zbtlink_zbt-we826-e
   SOC := mt7620a
   IMAGE_SIZE := 32448k
