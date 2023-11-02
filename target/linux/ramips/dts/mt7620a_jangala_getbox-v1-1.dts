@@ -1,7 +1,7 @@
 #include "mt7620a_zbtlink_zbt-we826.dtsi"
 
 / {
-	compatible = "zbtlink,zbt-we826-32m", "zbtlink,zbt-we826", "ralink,mt7620a-soc";
+	compatible =  ,"jangala,getbox-v1-1", "zbtlink,zbt-we826", "ralink,mt7620a-soc";
 	model = "Get Box (Lamb)";
 };
 
