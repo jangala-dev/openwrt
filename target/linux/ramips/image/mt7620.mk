@@ -1432,7 +1432,7 @@ define Device/jangala_getbox-v1-1
   DEVICE_MODEL := Get Box (Lamb)
   DEVICE_VARIANT := 32M
   DEVICE_PACKAGES := kmod-mt76x2 kmod-usb2 kmod-usb-ohci kmod-sdhci-mt7620
-  SUPPORTED_DEVICES += jangala_getbox-v1-1
+  SUPPORTED_DEVICES += getbox-v1-1
 endef
 TARGET_DEVICES += jangala_getbox-v1-1
 
