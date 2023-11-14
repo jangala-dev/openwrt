@@ -1,3 +1,4 @@
+
 #
 # MT7620A Profiles
 #
@@ -646,6 +647,15 @@ define Device/iptime_a104ns
 	kmod-usb-ledtrig-usbport
 endef
 TARGET_DEVICES += iptime_a104ns
+
+define Device/jangala_getbox-v1-1
+  SOC := mt7620a
+  IMAGE_SIZE := 14976k
+  DEVICE_VENDOR := Jangala
+  DEVICE_MODEL := GetBox-V1-1
+  DEVICE_PACKAGES := kmod-mt76x2 kmod-usb2 kmod-usb-ohci kmod-sdhci-mt7620
+endef
+TARGET_DEVICES += jangala_getbox-v1-1
 
 define Device/kimax_u25awf-h1
   SOC := mt7620a
