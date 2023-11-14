@@ -1425,6 +1425,17 @@ define Device/zbtlink_zbt-we826-32m
 endef
 TARGET_DEVICES += zbtlink_zbt-we826-32m
 
+define Device/zbtlink_zbt-we826-32m-unlocked
+  SOC := mt7620a
+  IMAGE_SIZE := 32384k
+  DEVICE_VENDOR := Zbtlink
+  DEVICE_MODEL := ZBT-WE826
+  DEVICE_VARIANT := 32M-Unlocked
+  DEVICE_PACKAGES := kmod-mt76x2 kmod-usb2 kmod-usb-ohci kmod-sdhci-mt7620
+  SUPPORTED_DEVICES += zbt-we826-32M-unlocked
+endef
+TARGET_DEVICES += zbtlink_zbt-we826-32m-unlocked
+
 define Device/zbtlink_zbt-we826-e
   SOC := mt7620a
   IMAGE_SIZE := 32448k
